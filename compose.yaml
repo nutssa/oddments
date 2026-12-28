@@ -1,0 +1,10 @@
+services:
+  oddments:
+    build: .
+    ports:
+      - "3001:3001"
+    volumes:
+      - oddments-data:/app/data
+    init: true
+volumes:
+  oddments-data:
